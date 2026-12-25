@@ -58,7 +58,7 @@ def get_customer_info(customer_id: str) -> dict:
     finally:
         conn.close()
 
-
+ 
 @mcp.tool()
 def search_customer(customer_name: str) -> list:
     """
