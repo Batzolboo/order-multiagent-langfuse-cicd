@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: batzolboo/order-multiagent
+        image: batzolboo/order-multiagent:6f64910dc6ce62e7c08b8ac866e077b0f67dd535
         imagePullPolicy: Always
 
         ports:
